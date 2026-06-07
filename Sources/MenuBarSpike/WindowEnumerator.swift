@@ -52,7 +52,7 @@ enum WindowEnumerator {
                 && window.bounds.origin.y >= 0
                 && window.bounds.origin.y < 30
                 && window.bounds.height > 0
-                && window.bounds.height <= 30
+                && window.bounds.height <= 40
                 && window.bounds.width > 0
                 && window.bounds.width <= 200
         }
